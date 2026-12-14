@@ -1,0 +1,15 @@
+[project]
+name = "little-tidal-api"
+version = "1.0.0"
+dependencies = [
+    "fastapi",
+    "fastapi-utils",
+    "slowapi",
+    "requests",
+]
+
+[tool.vercel]
+entrypoint = "main:app"
+
+[tool.fastapi]
+entrypoint = "main:app"
