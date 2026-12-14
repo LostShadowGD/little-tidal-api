@@ -291,12 +291,13 @@ Example Response (truncated):
 3. fill it like this (all are strings, so must be enclosed with quotes, except userID):
 ```
 {
-    "refreshToken": YOUR_TIDAL_REFRESH_TOKEN,
+    "refreshToken": "YOUR_TIDAL_REFRESH_TOKEN",
     "userID": YOUR_TIDAL_USER_ID,
-    "deviceCode": YOUR_TIDAL_DEVICE_CODE
+    "deviceCode": "YOUR_TIDAL_DEVICE_CODE"
 }
 ```
 4. run `fastapi run` (careful, if you're configured badly, this could be the open internet)
+
 IF USING A SERVICE LIKE VERCEL, FORK THE REPOSITORY **PRIVATELY** AND UPLOAD YOUR TOKENS THERE. THE SERVER WILL NOT WORK WITHOUT THEM. DO NOT PUSH YOUR TOKENS UPSTREAM.
 (environment variables are not yet supported, coming soon™︎)
 
