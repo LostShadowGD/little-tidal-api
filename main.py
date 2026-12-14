@@ -142,8 +142,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-tidalCred = json.loads(os.environ["LITTLE_TIDAL_API_CRED"])
-
+tidalCred = json.loads(open("./tidal-tok.json").read())
 @app.on_event("startup")
 @repeat_every(seconds=60 * 60 * 2)
 def refresh():
