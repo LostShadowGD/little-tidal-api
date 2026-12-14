@@ -6,6 +6,7 @@ dependencies = [
     "fastapi-utils",
     "slowapi",
     "requests",
+    "typing-inspect"
 ]
 
 [tool.vercel]
