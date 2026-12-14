@@ -293,6 +293,7 @@ Example Response (truncated):
     "deviceCode": YOUR_TIDAL_DEVICE_CODE
 }
 ```
+4. run `fastapi run` (careful, if you're configured badly, this could be the open internet)
 IF USING A SERVICE LIKE VERCEL, FORK THE REPOSITORY **PRIVATELY** AND UPLOAD YOUR TOKENS THERE. THE SERVER WILL NOT WORK WITHOUT THEM. DO NOT PUSH YOUR TOKENS UPSTREAM.
 (environment variables are not yet supported, coming soon™︎)
 
