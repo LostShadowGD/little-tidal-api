@@ -6,6 +6,7 @@ A tiny API for TIDAL (probably full of vulnerabilities lol), but open for public
 ### `/search`
 - `q` (str) - search query
 - `st` (str) - search type (`tracks` or `albums`)
+
 Example Response (truncated):
 ```
 {
@@ -84,6 +85,7 @@ Example Response (truncated):
 
 ### `/track`
 - `id` (int) - TIDAL track ID
+
 Example Response:
 ```
 {
@@ -156,6 +158,7 @@ Example Response:
 
 ### `/album`
 - `id` (int) - TIDAL album ID
+
 Example Response (truncated):
 ```
 {
