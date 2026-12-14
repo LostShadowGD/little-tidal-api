@@ -293,6 +293,8 @@ Example Response (truncated):
     "deviceCode": YOUR_TIDAL_DEVICE_CODE
 }
 ```
+IF USING A SERVICE LIKE VERCEL, FORK THE REPOSITORY **PRIVATELY** AND UPLOAD YOUR TOKENS THERE. THE SERVER WILL NOT WORK WITHOUT THEM. DO NOT PUSH YOUR TOKENS UPSTREAM.
+(environment variables are not yet supported, coming soon™︎)
 
 ## Disclaimer
 This project and it's maintainers are not affiliated with TIDAL in any way. This project does not provide access to audio streams or access to copyrighted materials (and never will). Everything here comes from public APIs.
